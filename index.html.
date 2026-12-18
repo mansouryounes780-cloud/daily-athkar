@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>الأذكار اليومية</title>
+  <style>
+    body{font-family:system-ui,sans-serif;background:#0f241b;color:#f3f7f5;margin:0;padding:16px}
+    .card{background:#173629;border:1px solid #2b5c47;border-radius:14px;padding:16px;margin-bottom:12px}
+    .tag{display:inline-block;background:#23523e;padding:4px 10px;border-radius:999px;font-size:13px;margin-bottom:8px}
+    h1{margin:0 0 14px;font-size:22px}
+  </style>
+</head>
+<body>
+  <h1>الأذكار اليومية</h1>
+  <div class="card">
+    <div class="tag">آية اليوم · سورة البقرة 281</div>
+    <div>وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ</div>
+  </div>
+  <div class="card">
+    <div class="tag">دعاء السفر · تكرار 1</div>
+    <div>اللهم إنا نسألك في سفرنا هذا البر والتقوى</div>
+  </div>
+</body>
+</html>
